@@ -1,0 +1,13 @@
+{
+  "name": "mawared",
+  "version": "1.0.0",
+  "description": "Ask about your Mawared restaurant account: orders, invoices, monthly purchases, suppliers and product prices. Read-only.",
+  "author": {
+    "name": "Mawared",
+    "email": "info@mawaredapp.ai",
+    "url": "https://mawaredapp.ai"
+  },
+  "homepage": "https://mawaredapp.ai/ai-assistants",
+  "license": "UNLICENSED",
+  "privacyPolicyUrl": "https://mawaredapp.ai/privacy"
+}

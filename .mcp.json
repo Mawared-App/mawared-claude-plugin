@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mawared": {
+      "type": "http",
+      "url": "https://mawaredapp.ai/mcp"
+    }
+  }
+}
