@@ -1,0 +1,14 @@
+{
+  "name": "mawared",
+  "owner": {
+    "name": "Mawared",
+    "email": "info@mawaredapp.ai"
+  },
+  "plugins": [
+    {
+      "name": "mawared",
+      "source": "./",
+      "description": "Ask about your Mawared restaurant account: orders, invoices, monthly purchases, suppliers and product prices. Read-only."
+    }
+  ]
+}
